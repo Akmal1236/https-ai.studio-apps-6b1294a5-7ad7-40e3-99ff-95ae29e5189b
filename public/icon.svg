@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0d0f13"/>
+  <rect x="64" y="64" width="384" height="384" rx="76" stroke="#272b36" stroke-width="6"/>
+  <!-- Stacked layer frames -->
+  <rect x="132" y="148" width="204" height="176" rx="20" fill="#1c2028" stroke="#475569" stroke-width="8"/>
+  <rect x="176" y="188" width="204" height="176" rx="20" fill="#15181e" stroke="#f59e0b" stroke-width="10"/>
+  <!-- Aperture ring inside top frame -->
+  <circle cx="278" cy="276" r="46" stroke="#f8fafc" stroke-width="10"/>
+  <circle cx="278" cy="276" r="18" fill="#f59e0b"/>
+  <!-- Crop corner ticks -->
+  <path d="M108 136V108H136" stroke="#f59e0b" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M404 376V404H376" stroke="#f59e0b" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

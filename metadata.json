@@ -1,0 +1,6 @@
+{
+  "name": "ChobiStudio — Offline Photo Studio",
+  "description": "অফলাইন অ্যান্ড্রয়েড ও ওয়েব ফটো স্টুডিও — রিটাচ, লেয়ার ম্যানেজমেন্ট, কালার গ্রেডিং, ব্যাকগ্রাউন্ড ও এআই রিমুভাল এবং ৩.৫×৪.৫ পাসপোর্ট ও 4R ৯-ফটো প্রিন্ট স্টুডিও।",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
